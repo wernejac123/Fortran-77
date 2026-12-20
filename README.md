@@ -10,9 +10,7 @@ gfortran -std=legacy -Wall -Wextra
 -Wconversion file_name.f -o file_name
 strip file_name 
 
--A few of these programs I got from James Hall on the FreeDOS youtube channel with minor changes like adding STOP and indenting loops.
-
--struct.f was compiled in gfrotran in linux using:
+-struct.f was compiled in gfortran in linux using:
 gfortran -std=legacy -fdec-structure -g -Wall -Werror -Wextra -Wconversion struct.f -o struct
 
 strip -s struct
