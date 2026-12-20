@@ -5,6 +5,7 @@ C T:TEMP ARRAY
       SUBROUTINE BSORT(A,N)
       CHARACTER*10 A(*)
       CHARACTER*10 T
+      
       DO 50 I=N,2,-1
        DO 25 J=1,N-1,1
         IF(A(J).GT.A(J+1))THEN
